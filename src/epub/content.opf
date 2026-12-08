@@ -31,18 +31,18 @@
 		<dc:title id="title">The Damnation of Theron Ware</dc:title>
 		<meta property="file-as" refines="#title">Damnation of Theron Ware, The</meta>
 		<dc:subject id="subject-1">Psychological fiction</dc:subject>
-		<dc:subject id="subject-2">Clergy--Fiction</dc:subject>
-		<dc:subject id="subject-3">New York (State)--Fiction</dc:subject>
-		<dc:subject id="subject-4">Belief and doubt--Fiction</dc:subject>
-		<dc:subject id="subject-5">Methodists--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh85108438</meta>
+		<dc:subject id="subject-2">Clergy--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">sh85026951</meta>
+		<dc:subject id="subject-3">New York (State)--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh2008108411</meta>
+		<dc:subject id="subject-4">Belief and doubt--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh2009116923</meta>
+		<dc:subject id="subject-5">Methodists--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">sh2008107475</meta>
 		<meta property="schema:genre">Fiction</meta>
